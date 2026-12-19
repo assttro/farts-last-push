@@ -1,0 +1,142 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Fart's Last Push</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#172e29;background:radial-gradient(ellipse,#f5ffef99,transparent 74%),linear-gradient(#95c7b755 1px,transparent 1px),linear-gradient(90deg,#95c7b755 1px,transparent 1px),#cfece2;background-size:auto,68px 68px,68px 68px,auto;font: bold 16px Arial,sans-serif;user-select:none;touch-action:manipulation}
+main{height:100svh;min-height:475px;max-height:1000px;width:min(92%,520px);margin:auto;display:flex;align-items:center;flex-direction:column;padding:clamp(12px,4vh,48px) 0;gap:clamp(6px,1.6vh,19px);text-align:center}
+h1{margin:0;font:1000 min(9vw,6.5vh,52px)/1.07 Arial,sans-serif;letter-spacing:-.066em;-webkit-text-stroke:.035em;transform:rotate(-2deg);text-shadow:0 .07em white}
+p{margin:8px 0 0;font-size:clamp(13px,2vh,17px)}
+#scene{flex:1;min-height:0;width:100%;overflow:visible}
+#panel{width:min(94%,404px);display:grid;gap:clamp(10px,2vh,20px)}
+#rail{height:34px;position:relative;background:#fffef4;border:3px solid;border-radius:15px;box-shadow:0 3px #162e29}
+#zone{position:absolute;height:100%;background:repeating-linear-gradient(-55deg,#b4fa50 0 8px,#9bea42 8px 15px);border-inline:2px solid}
+#needle{position:absolute;background:#172e29;width:9px;top:-10px;bottom:-10px;transform:translateX(-50%);border-radius:5px;box-shadow:0 0 0 2px white}
+button{font:inherit;color:inherit;cursor:pointer;border:3px solid;border-radius:18px;background:#b6fa50;box-shadow:0 5px #172e29;height:clamp(48px,8vh,72px);font-size:23px;font-weight:1000;-webkit-tap-highlight-color:transparent}
+button:active{transform:translateY(4px);box-shadow:0 1px}button:hover{background:#c5ff68}
+#meter{display:flex;align-items:center;gap:5px;width:min(74%,300px);font-size:14px}
+i{height:13px;background:#ffffffaa;border:2px solid;border-radius:5px;flex:1}i.on{background:#acfa47}b{margin-left:6px;white-space:nowrap}
+#sound{position:fixed;right:14px;top:14px;width:40px;height:40px;display:grid;place-items:center;border:2px solid;box-shadow:0 2px;border-radius:50%;background:#fffef4}
+#head,#guy{transform-origin:210px 180px}#head{animation:breathe 2s ease-in-out infinite} @keyframes breathe{50%{transform:translateY(4px) rotate(1deg)}}
+#squeeze,#smile,.win #mouth,.hit #eyes,.win #sweat,.win #rail{display:none}.hit #squeeze,.win #smile{display:block}.win #head{animation:yay .55s infinite alternate}@keyframes yay{to{transform:translateY(-12px) rotate(-7deg)}}
+#note{font-size:16px;height:19px}#sweat{animation:drip 1.5s infinite}@keyframes drip{to{transform:translateY(14px);opacity:0}}
+@media(max-width:620px){#sound{top:7px;right:7px;width:30px;height:30px}main{padding-top:32px}h1{font-size:min(8.8vw,5.7vh)}}
+</style>
+<main><header><h1>FART'S LAST PUSH</h1><p id="story">8 days. No poop. Help Fart out.</p></header>
+<div id=meter><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><b id=count>0 / 8</b></div>
+<svg id=scene viewBox="0 0 420 382" xmlns="http://www.w3.org/2000/svg">
+<g stroke="#192e2a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="#fffef4">
+<ellipse cx="210" cy="351" rx="185" ry="17" fill="#75af9b" stroke="none" opacity=".45"/>
+<g id=paper><path d="M39 310h51v32q-26 15-51 0z"/><ellipse cx="64.5" cy="310" rx="25.5" ry="10"/><ellipse cx="64" cy="310" rx="10" ry="4" fill="#ba996e"/><path d="M63 320v30q-20 8-39-1l12-5v-32q6 8 27 8"/></g>
+<g transform="rotate(10 355 340)"><rect x="349" y="198" width="12" height="132" rx="6" fill="#f5b565"/><path d="M326 342q3-23 19-25v-9h20v9q18 3 19 25" fill="#fa7255"/><rect x="321" y="339" width="68" height="10" rx="5" fill="#d55241"/><path d="M339 330l5-4" stroke="white"/></g>
+<rect x="117" y="148" width="186" height="113" rx="20"/><rect x="112" y="143" width="196" height="17" rx="7"/>
+<path d="M124 250q4 47 51 58l-10 31q-1 9 11 9h68q12 0 11-9l-10-31q47-11 51-58" fill="#e7f7f6"/>
+<path d="M177 307q32 8 66 0M173 337h73" stroke="#9ec7c3"/>
+<rect x="113" y="243" width="194" height="19" rx="9"/>
+<g id="guy">
+<g id="leg"><path d="M209 238l-48-16q-43-15-42 25l12 70 43 1-4-52 35 10" fill="#39445b"/><path d="M130 305l45-4 3 16-46 4z" fill="#536077"/>
+<path d="M136 319l38-4q9 9 8 32-18 10-72 4-6-28 26-32z"/><path d="M110 342q42 5 71-3M135 321l6 6m4-8 6 6"/></g>
+<use href="#leg" transform="translate(420 0) scale(-1 1)"/>
+<path d="M146 164q-30-43 18-40h90q51-4 20 40 43 25 35 62l-39 9-6-17-4 31q-50 12-100 0l-4-31-6 17-39-9q-8-37 35-62" fill="#a493ed"/>
+<path d="M157 215l-4-19m110 19 4-19M189 177v25m42-25v25" fill="none"/>
+<path d="M177 237l14-18h38l14 18" fill="none" stroke="#7565ba"/>
+<g id=hand><path d="M121 217q-22 18-7 31 4 8 11 4 9 9 16 0 12 3 13-14 2-23-33-21" fill="#ffbe99"/><path d="M125 252l-1-9m17 9-1-9"/><rect x="109" y="202" width="50" height="21" rx="8" fill="#c6b8ff" transform="rotate(13 134 212)"/></g><use href="#hand" transform="translate(420 0) scale(-1 1)"/>
+<g id=head>
+<path fill="#50372c" d="M127 123Q96 86 131 42 150 14 197 13l-7-9 29 8q60 0 79 57l4 40-10-7-5 37-20 7H148z"/>
+<path fill="#ffc6a4" d="M143 96q-24-9-16 18 4 13 20 12 19 55 63 54 45 0 63-54 16 1 20-12 8-27-16-18l-4-40H147z"/>
+<path fill="#604234" d="M132 91l-9-7q1-54 69-66 84-15 102 61l-11 17-18-32-2 13-20-22 1 16-19-17-6 16-5-19-25 21 5-20-31 23 4-14-25 36z" stroke="none"/>
+<path d="M141 94l26-33-4 14 31-23-5 20 25-21 5 19 6-16 19 17-1-16 20 22 2-13 16 29" fill="none" stroke-width="3"/>
+<path d="M152 48l14-11m8-3 9-4m60 2 12 7" stroke="#967057"/>
+<path d="M150 124h22m76 0h22" stroke="#fa8b78" stroke-width="9"/>
+<path d="M207 114l-5 14 10 2" fill="none" stroke="#b66e58" stroke-width="3"/>
+<path d="M157 82l29-5m48 0 29 5" stroke="#593a2c" stroke-width="6"/>
+<g id=eyes fill="#202323"><path d="M153 102q18-10 36 0m42 0q18-10 36 0" fill="#fff"/><ellipse cx="174" cy="105" rx="5" ry="7"/><ellipse cx="246" cy="105" rx="5" ry="7"/></g>
+<path id=squeeze d="M160 97l21 8-21 6m100-14-21 8 21 6" fill="none"/>
+<g fill="none" stroke="#171b21" stroke-width="6"><path id=lens d="M137 93q26-9 55-2 12 5 3 24-4 11-26 10-29 1-28-31"/><use href="#lens" transform="translate(420 0) scale(-1 1)"/><path d="M199 97q11-6 22 0"/></g>
+<path id=mouth d="M192 149q18-7 36 0" fill="none"/><path id=smile d="M188 142q22 36 44 0z"/>
+<path id=sweat d="M305 87q-21 30 0 30t0-30M115 60q-16 24 0 24t0-24" fill="#62c9fa" stroke-width="3"/>
+</g></g></g></svg>
+<div id=panel><div id=note aria-live=polite>Push when the line hits green.</div><div id=rail><div id=zone></div><div id=needle></div></div><button id=push>PUSH</button></div>
+</main>
+<button id=sound aria-label="Toggle sound" aria-pressed=true><svg width=19 height=19 viewBox="0 0 20 20" fill="#172e29"><path d="M1 7h4l6-5v16l-6-5H1z"/><path id=waves d="M14 6q4 4 0 8m2-11q6 7 0 14" stroke="#172e29" fill="none" stroke-width="2"/></svg></button>
+<script>
+const el=id=>document.getElementById(id), centers=[.5,.7,.29,.6,.36,.77,.24,.5]
+let n=0, misses=0, pos=0, width, center, start=performance.now(), lock=0, enabled=true, ac
+function setup(){
+ center=centers[n];width=.31-n*.021
+ el('zone').style.left=(center-width/2)*100+'%'
+ el('zone').style.width=width*100+'%'
+}
+function frame(t){
+ if(t>=lock&&n<8){
+ pos=.5-.49*Math.cos(Math.PI*Math.max(0,t-start)/(1270-n*66))
+ el('needle').style.left=100*pos+'%'
+ }
+ requestAnimationFrame(frame)
+}
+function tone(a,b,d,delay=0,type='sine'){
+ if(!enabled)return
+ try{
+ ac??=new AudioContext()
+ if(ac.state==='suspended')ac.resume()
+ let t=ac.currentTime+delay,o=ac.createOscillator(),g=ac.createGain()
+ o.type=type;o.frequency.setValueAtTime(a,t);o.frequency.exponentialRampToValueAtTime(b,t+d)
+ g.gain.setValueAtTime(.001,t);g.gain.linearRampToValueAtTime(.15,t+.01);g.gain.exponentialRampToValueAtTime(.001,t+d)
+ o.connect(g);g.connect(ac.destination);o.start(t);o.stop(t+d)
+ }catch{}
+}
+el('sound').onclick=()=>{
+ enabled=!enabled;el('sound').setAttribute('aria-pressed',enabled)
+ el('waves').setAttribute('d',enabled?'M14 6q4 4 0 8m2-11q6 7 0 14':'M14 7l5 6m0-6-5 6')
+ tone(440,660,.12)
+}
+function progress(){
+ document.querySelectorAll('i').forEach((v,j)=>v.classList.toggle('on',j<n))
+ el('count').textContent=n+' / 8'
+}
+function play(){
+ let t=performance.now()
+ if(t<lock)return
+ if(n===8){
+ n=misses=0;document.body.className='';progress();setup();start=t;pos=.01
+ el('story').textContent='8 days. No poop. Help Fart out.'
+ el('note').textContent='Push when the line hits green.'
+ el('push').textContent=matchMedia('(pointer:fine)').matches?'PUSH  ·  SPACE':'PUSH';return
+ }
+ let delta=pos-center,hit=Math.abs(delta)<=width/2
+ lock=t+(hit?470:330)
+ if(hit){
+ n++;progress()
+ document.body.classList.add('hit')
+ el('guy').animate([{transform:'none'},{transform:'translateY(13px) scale(1.06,.88)'},{transform:'translateY(-6px)'},{transform:'none'}],410)
+ tone(110,38,.24,0,'sawtooth');tone(350+n*55,480+n*55,.18,.1)
+ el('note').textContent=['','A little rumble.','It moved!','Keep going.','Halfway there.','The pipes are shaking.','So close.','One last push!'][n]||'Finally!'
+ if(n===8){
+ document.body.className='win';lock=t+680
+ el('story').textContent='He finally pooped.'
+ el('note').textContent=misses===0?'8 perfect pushes. Flawless.':'8 pushes · '+misses+' miss'+(misses===1?'':'es')
+ el('push').textContent='PLAY AGAIN'
+ ;[392,494,587,784].forEach((f,j)=>tone(f,f,.4,.23+.1*j))
+ for(let j=0;j<60;j++){
+ let p=document.createElement('span')
+ p.style.cssText='position:fixed;pointer-events:none;top:45%;left:50%;width:9px;height:15px;background:'+['#f57951','#a393ea','#a3e144','#ffca40'][j%4]
+ document.body.append(p)
+ let x=Math.random()*94-47
+ p.animate([{transform:'none'},{transform:'translate('+x*.7+'vw,-'+(12+Math.random()*32)+'vh) rotate(320deg)',offset:.35},{transform:'translate('+x+'vw,48vh) rotate(740deg)',opacity:0}],1100+Math.random()*750).onfinish=()=>p.remove()
+ }
+ return
+ }
+ setTimeout(()=>{document.body.classList.remove('hit');setup();start=lock;pos=.01;el('needle').style.left='1%'},450)
+ }else{
+ misses++;tone(135,48,.3,0,'triangle')
+ el('note').textContent='Just gas. Try again.'
+ el('scene').animate([0,-7,7,-5,5,0].map(x=>({transform:'translateX('+x+'px)'})),260)
+ start+=330
+ }
+}
+el('push').onclick=play
+document.addEventListener('keydown',e=>{
+ if(e.code==='Space'&&e.target!==el('sound')){e.preventDefault();if(!e.repeat)play()}
+})
+el('sound').addEventListener('click',()=>el('sound').blur())
+if(matchMedia('(pointer:fine)').matches)el('push').textContent='PUSH  ·  SPACE'
+setup();requestAnimationFrame(frame)
+</script></html>
+
